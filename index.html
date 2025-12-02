@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Selenium Store</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="auth-body">
+
+<div id="auth-container">
+    <div id="login-box" class="auth-box">
+        <h2>Iniciar Sesión</h2>
+        <form id="form-login">
+            <div class="input-group">
+                <label for="login-username">Usuario</label>
+                <input type="text" id="login-username" placeholder="Ingresa tu usuario" required>
+            </div>
+            <div class="input-group">
+                <label for="login-password">Contraseña</label>
+                <input type="password" id="login-password" placeholder="Ingresa tu contraseña" required>
+            </div>
+            <button type="submit" id="btn-login" class="btn">Entrar</button>
+        </form>
+        <p class="toggle-text">¿No tienes cuenta? <a id="link-to-register">Regístrate aquí</a></p>
+    </div>
+
+    <div id="register-box" class="auth-box hidden">
+        <h2>Crear Cuenta</h2>
+        <form id="form-register">
+            <div class="input-group">
+                <label for="reg-username">Nuevo Usuario</label>
+                <input type="text" id="reg-username" placeholder="Elige un nombre de usuario" required>
+            </div>
+            <div class="input-group">
+                <label for="reg-password">Nueva Contraseña</label>
+                <input type="password" id="reg-password" placeholder="Elige una contraseña" required>
+            </div>
+            <button type="submit" id="btn-register" class="btn">Registrarse</button>
+        </form>
+        <p class="toggle-text">¿Ya tienes cuenta? <a id="link-to-login">Inicia sesión</a></p>
+    </div>
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>
